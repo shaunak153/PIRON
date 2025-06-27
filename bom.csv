@@ -1,0 +1,29 @@
+Reference,Value,Footprint,Qty,DNP,Description
+"C1,C5,C6,C7,C8,C10,C11",100nF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,7,,Unpolarized capacitor
+"C2,C3",1uF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,2,,Unpolarized capacitor
+C4,4.7uF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,1,,Unpolarized capacitor
+"C9,C12",22uf/Tantalium,Capacitor_Tantalum_SMD:CP_EIA-6032-15_Kemet-U_Pad2.25x2.35mm_HandSolder,2,,Tantalium
+"D1,D2",MBR0530,Diode_SMD:D_SOD-123,2,,"30V 0.5A Schottky Power Rectifier Diode, SOD-123"
+J1,OLED,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,1,,"Generic connector, single row, 01x04, script generated"
+J2,PROGRAM,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,1,,"Generic connector, single row, 01x06, script generated"
+J3,VIB_SW,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1,,"Generic connector, single row, 01x02, script generated"
+J4,USB_C_Receptacle_USB2.0_16P,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,,USB 2.0-only 16P Type-C Receptacle connector
+J5,T+,Fuse:Fuseholder_Littlefuse_102_122_single,1,,"Generic connector, single row, 01x01, script generated"
+J6,T-,Fuse:Fuseholder_Littlefuse_102_122_single,1,,"Generic connector, single row, 01x01, script generated"
+J7,SUP,Fuse:Fuseholder_Littlefuse_102_122_single,1,,"Generic connector, single row, 01x01, script generated"
+Q1,BC847,Package_TO_SOT_SMD:SOT-23,1,,"0.1A Ic, 45V Vce, NPN Transistor, SOT-23"
+Q2,IRFR9024NTRPBF,Package_TO_SOT_SMD:TO-252-2,1,,Brand: Infineon Technologies Mount: Surface Mount Case/Package: DPAK Drain to Source Voltage (Vdss): -55 V Continuous Drain Current (ID): 11 A Threshold Voltage: -4 V Rds On Max: 175 mOhm Gate to Source Voltage (Vgs): 20 V Power Dissipation: 38 W Input Capacitance: 350 pF
+"R1,R7,R12",10K,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,3,,Resistor
+"R2,R4,R9,R11",1K,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,4,,Resistor
+R3,100K,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1,,Resistor
+R5,0.05R,Resistor_SMD:R_1206_3216Metric,1,,Resistor
+R6,TBD,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1,,Resistor
+R8,1OK,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1,,Resistor
+"R10,R14",0R,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,2,,Resistor
+R13,27K,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1,,Resistor
+SW1,KEY1,Button_Switch_SMD:SW_SPST_SKQG_WithoutStem,1,,Omron B3FS 6x6mm single pole normally-open tactile switch
+SW2,KEY2,Button_Switch_SMD:SW_SPST_SKQG_WithoutStem,1,,Omron B3FS 6x6mm single pole normally-open tactile switch
+U1,CH224K,Package_SO:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm,1,,"100W USB Type-C PD3.0/2.0, BC1.2 Sink Controller, SSOP-10"
+U2,MCP602,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,1,,"Dual 2.7V to 6.0V Single Supply CMOS Op Amps, DIP-8/SOIC-8/TSSOP-8"
+U3,STM32F103C8Tx,Package_QFP:LQFP-48_7x7mm_P0.5mm,1,,"STMicroelectronics Arm Cortex-M3 MCU, 64KB flash, 20KB RAM, 72 MHz, 2.0-3.6V, 37 GPIO, LQFP48"
+U4,AMS1117-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,1,,"1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
