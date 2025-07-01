@@ -17,3 +17,4 @@ sym-lib-table-bak
 *.dcm
 *.sch-bak
 *.kicad_pcb-bak
+/firmware/piron/.vscode
