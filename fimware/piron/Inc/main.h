@@ -63,6 +63,8 @@ void Error_Handler(void);
 #define CURR_SENSE_GPIO_Port GPIOA
 #define VOLTAGE_SENSE_Pin GPIO_PIN_2
 #define VOLTAGE_SENSE_GPIO_Port GPIOA
+#define KEY2_Pin GPIO_PIN_3
+#define KEY2_GPIO_Port GPIOA
 #define CFG1_Pin GPIO_PIN_6
 #define CFG1_GPIO_Port GPIOA
 #define CFG2_Pin GPIO_PIN_7

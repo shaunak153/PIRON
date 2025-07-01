@@ -53,6 +53,12 @@ void MX_GPIO_Init(void)
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(GPIOA, CFG1_Pin|CFG2_Pin|CFG3_Pin, GPIO_PIN_RESET);
 
+  /*Configure GPIO pin : KEY2_Pin */
+  GPIO_InitStruct.Pin = KEY2_Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_IT_RISING;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  HAL_GPIO_Init(KEY2_GPIO_Port, &GPIO_InitStruct);
+
   /*Configure GPIO pins : CFG1_Pin CFG2_Pin CFG3_Pin */
   GPIO_InitStruct.Pin = CFG1_Pin|CFG2_Pin|CFG3_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;

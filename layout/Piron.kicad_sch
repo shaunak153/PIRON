@@ -5286,6 +5286,10 @@
 		(uuid "07e3f236-5f26-442a-8e05-075310d69b13")
 	)
 	(no_connect
+		(at 199.39 73.66)
+		(uuid "0b2f1d2e-09c3-42bd-aef2-b23f85c08ebb")
+	)
+	(no_connect
 		(at 49.53 60.96)
 		(uuid "19e9679d-e553-49c2-a872-3414c94e7a0c")
 	)
@@ -5296,10 +5300,6 @@
 	(no_connect
 		(at 166.37 73.66)
 		(uuid "32efd089-6ad9-4cb3-bddb-52cac1ee9e92")
-	)
-	(no_connect
-		(at 199.39 68.58)
-		(uuid "4f1e43f1-0d61-41b2-ab53-4c3ee982af74")
 	)
 	(no_connect
 		(at 166.37 81.28)
@@ -7624,7 +7624,7 @@
 		(uuid "86719b72-bef7-4047-85d0-e435645da281")
 	)
 	(label "KEY2"
-		(at 199.39 73.66 0)
+		(at 199.39 68.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
