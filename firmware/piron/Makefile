@@ -197,4 +197,10 @@ clean:
 #######################################
 -include $(wildcard $(BUILD_DIR)/*.d)
 
+#######################################
+# flash
+#######################################
+flash:
+	STM32_Programmer_CLI -c port=SWD -d build/piron.hex -v -rst
+
 # *** EOF ***

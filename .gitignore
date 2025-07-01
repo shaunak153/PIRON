@@ -1,5 +1,5 @@
 /layout/Piron-backups
-/fimware/piron/build
+/firmware/piron/build
 *.bak
 *.kicad_prl
 *.kicad_sch-bak
