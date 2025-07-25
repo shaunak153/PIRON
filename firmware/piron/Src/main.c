@@ -21,6 +21,7 @@
 #include "adc.h"
 #include "tim.h"
 #include "gpio.h"
+#include "ch224k_driver.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -102,6 +103,7 @@ int main(void)
     /* USER CODE END WHILE */
     HAL_GPIO_TogglePin(GPIOC,GPIO_PIN_13);
     HAL_Delay(1000);
+    service_ch224k();
 
     /* USER CODE BEGIN 3 */
   }
