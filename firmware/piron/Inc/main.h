@@ -65,6 +65,7 @@ void Error_Handler(void);
 #define VOLTAGE_SENSE_GPIO_Port GPIOA
 #define KEY2_Pin GPIO_PIN_3
 #define KEY2_GPIO_Port GPIOA
+#define KEY2_EXTI_IRQn EXTI3_IRQn
 #define CFG1_Pin GPIO_PIN_6
 #define CFG1_GPIO_Port GPIOA
 #define CFG2_Pin GPIO_PIN_7
@@ -75,8 +76,10 @@ void Error_Handler(void);
 #define PG_GPIO_Port GPIOA
 #define VIB_SW_Pin GPIO_PIN_4
 #define VIB_SW_GPIO_Port GPIOB
+#define VIB_SW_EXTI_IRQn EXTI4_IRQn
 #define KEY1_Pin GPIO_PIN_5
 #define KEY1_GPIO_Port GPIOB
+#define KEY1_EXTI_IRQn EXTI9_5_IRQn
 #define SCL_OLED_Pin GPIO_PIN_6
 #define SCL_OLED_GPIO_Port GPIOB
 #define SDA_OLED_Pin GPIO_PIN_7
